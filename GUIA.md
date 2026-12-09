@@ -12,8 +12,10 @@ e `historico.md`.
    público ("E você...?", "Conta nos comentários", "Qual é o seu...?"). Os comentários
    ficam desativados. CTAs permitidos: salvar, compartilhar, conclusão/reflexão afirmativa,
    apresentar o NaptFit ou um recurso real do app — variando entre eles.
-3. **Frequência:** 1 post por dia útil (segunda a sexta), às **10h** (America/Fortaleza).
-   Sem posts em sábado e domingo.
+3. **Frequência (atualizada pelo responsável em 09/12/2026):** 3 posts por semana, às
+   **terças, quintas e sábados**, às **10h** (America/Fortaleza). Sem posts nos outros dias.
+   A rotina roda às segundas, quartas e sextas à tarde e prepara o post do dia seguinte.
+   (Antes: 1 post por dia útil, de segunda a sexta.)
 4. **Limite do plano gratuito do Metricool: 20 posts agendados por mês.** Antes de criar
    um post, conte no `historico.md` quantos posts já existem no mês da publicação.
    Se já houver 20, não crie; registre que o limite foi atingido.
