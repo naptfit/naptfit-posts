@@ -9,7 +9,7 @@ A boa notícia é que habilidade culinária se adquire. O Guia sugere:
 
 E há um ganho que aparece com a prática: “Com maior domínio de técnicas culinárias, você poderá reduzir em muito o tempo de preparo dos alimentos”.
 
-Foi pensando nesse momento de “tenho os ingredientes, mas não sei o que fazer” que o NaptFit tem o Chef IA, um recurso premium: você digita os ingredientes que tem, e ele gera uma receita.
+Para esse momento de “tenho os ingredientes, mas não sei o que fazer”, o NaptFit tem o Chef IA, um recurso premium: você digita os ingredientes que tem, e ele gera uma receita.
 
 A receita gerada é um ponto de partida. Quem tem alergia, intolerância ou segue orientação de um médico ou nutricionista deve conferir os ingredientes e adaptar o preparo.
 
